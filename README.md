@@ -54,6 +54,7 @@ SEC_USER_AGENT=CS439 final project your_email@example.edu
 `DB_PASSWORD` may be omitted when the local PostgreSQL authentication method does
 not require a password. `SEC_USER_AGENT` is required by the SEC and must contain a
 real project/contact email.
+(I have already included my own .env file)
 
 ## Python setup
 
