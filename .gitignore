@@ -1,0 +1,16 @@
+# Environments & Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets & local cache
+.env
+data/cache/
+data/companies.csv
+data/*.sqlite3
+*.json
+
+# Generated charts
+figures/*.png
