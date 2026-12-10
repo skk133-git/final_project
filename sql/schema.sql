@@ -1,4 +1,6 @@
 -- schema.sql
+-- This file can be run with:
+-- psql -U your_postgres_user -d cs439_ai_roi -f sql/schema.sql
 CREATE TABLE IF NOT EXISTS companies (
     company_id SERIAL PRIMARY KEY,
     cik VARCHAR(10) NOT NULL UNIQUE,

@@ -13,7 +13,7 @@ and saves the charts below under `figures/`.
 - PostgreSQL 14 or newer is recommended
 - `psql` and a PostgreSQL account with permission to create the project database,
   tables, indexes, and insert rows
-- Network access to `data.sec.gov` for live SEC data
+- Network access to `data.sec.gov` for live SEC data(if its not available the project will use fallback_companies.csv instead)
 
 The Python dependencies are listed in `requirements.txt`.
 
@@ -87,8 +87,15 @@ role name. The schema creates:
 
 ## Load a small sample
 
-This optional smoke test adds one company and two quarterly observations. Run it
-after initializing the schema.
+This optional smoke test adds two companies and four quarterly observations.
+Run it after initializing the schema.
+
+A standalone copy is available at
+[`sql/sample_data.sql`](sql/sample_data.sql):
+
+```bash
+psql -U your_postgres_user -d cs439_ai_roi -f sql/sample_data.sql
+```
 
 ```bash
 psql -U your_postgres_user -d cs439_ai_roi <<'SQL'
