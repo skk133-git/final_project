@@ -97,6 +97,21 @@ A standalone copy is available at
 psql -U your_postgres_user -d cs439_ai_roi -f sql/sample_data.sql
 ```
 
+### Run the sample without PostgreSQL
+
+CodeBench or another environment without PostgreSQL can run the bundled sample
+directly. It uses only the Python standard library and does not connect to a
+database:
+
+```bash
+python run_sample.py
+```
+
+The standalone sample is in [`data/sample_quarterly_financials.csv`](data/sample_quarterly_financials.csv).
+It prints the loaded rows, AI spending summary, forward-growth summary, and
+company/quarter record count. This is a data smoke test, not the full SEC
+analysis in `run_all.py`.
+
 ```bash
 psql -U your_postgres_user -d cs439_ai_roi <<'SQL'
 INSERT INTO companies (cik, ticker, company_name, sector)
