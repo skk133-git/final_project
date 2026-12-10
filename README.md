@@ -6,8 +6,9 @@ This project tests whether corporate AI spending proxies (CapEx and R&D relative
 
 
 ## Setup
- Install and start a PostgreSQL server separately. All dependencies and packages are inclueded in requirements.txt.
+ Install and start a PostgreSQL server separately. All dependencies and packages are included in requirements.txt.
 1. Create a virtual environment and install dependencies:
+python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 

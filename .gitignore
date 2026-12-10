@@ -6,7 +6,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Secrets & local cache
-.env
+
 data/cache/
 data/companies.csv
 *.json
