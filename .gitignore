@@ -8,8 +8,8 @@ __pycache__/
 # Secrets & local cache
 .DS_Store
 data/cache/
-data/companies.csv
+
 *.json
 
 # Generated charts
-figures/*.png
+
